@@ -1,0 +1,6 @@
+.terraform/
+*.tfstate*
+*.tfvars*
+*.tfplan
+data/train.csv
+data/validation.csv
